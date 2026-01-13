@@ -1,4 +1,4 @@
-# Among Us Polus Maze Task
+# Among Us Polus Maze Task (Test)
 
 Uh oh... it's the dreaded Maze Task again... yep! I coded the Among Us Maze Task in Python using the Tkinter package as the GUI. To use this application, first fork it, then run
 
