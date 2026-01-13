@@ -28,9 +28,9 @@ class Maze():
         """
         self.eheight = Entry(self.tkroot, font='Times 16')
         self.ewidth = Entry(self.tkroot, font='Times 16')
-        self.eheight.insert(END, 7)
-        self.ewidth.insert(END, 19)
-        self.canvas.create_window(450, 150, anchor=CENTER, window=self.eheight)
+        # self.eheight.insert(END, 7)
+        # self.ewidth.insert(END, 19)
+        # self.canvas.create_window(450, 150, anchor=CENTER, window=self.eheight)
         self.canvas.create_window(450, 200, anchor=CENTER, window=self.ewidth)
 
         """Home screen text"""
@@ -57,8 +57,8 @@ class Maze():
         self.errorc.create_text(450, 100, font='Times 20', text="Make sure the height and width you put are odd integers!")
 
         """Button for returning to home screen"""
-        self.go_back = Button(self.errorc, text="Return to main page", 
-            command=lambda:[self.errorc.destroy(), self.canvas.pack()])
+        # self.go_back = Button(self.errorc, text="Return to main page", 
+        #     command=lambda:[self.errorc.destroy(), self.canvas.pack()])
         self.errorc.create_window(450, 250, anchor=CENTER, window=self.go_back)
 
     def begin(self):
