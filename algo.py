@@ -25,23 +25,23 @@ def dfs(grid, vis, i, j, max_height, max_width):
 
     possible_dir = [] #Array of possible directions
 
-    """North"""
-    if i != 1:
-        if vis[i-2][j] == 0:
-            possible_dir.append(0)
-            vis[i-2][j] = 1
+    # """North"""
+    # if i != 1:
+    #     if vis[i-2][j] == 0:
+    #         possible_dir.append(0)
+    #         vis[i-2][j] = 1
 
-    """South"""
-    if i != max_height-2:
-        if vis[i+2][j] == 0:
-            possible_dir.append(2)
-            vis[i+2][j] = 1
+    # """South"""
+    # if i != max_height-2:
+    #     if vis[i+2][j] == 0:
+    #         possible_dir.append(2)
+    #         vis[i+2][j] = 1
 
-    """West"""
-    if j != 1:
-        if vis[i][j-2] == 0:
-            possible_dir.append(3)
-            vis[i][j-2] = 1
+    # """West"""
+    # if j != 1:
+    #     if vis[i][j-2] == 0:
+    #         possible_dir.append(3)
+    #         vis[i][j-2] = 1
     
     """East"""
     if j != max_width-2:
