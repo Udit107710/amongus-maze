@@ -28,7 +28,7 @@ def dfs(grid, vis, i, j, max_height, max_width):
     """North"""
     if i != 1:
         if vis[i-2][j] == 0:
-            possible_dir.append(0)
+                possible_dir.append(0)
             vis[i-2][j] = 1
 
     """South"""
@@ -43,11 +43,11 @@ def dfs(grid, vis, i, j, max_height, max_width):
             possible_dir.append(3)
             vis[i][j-2] = 1
     
-    """East"""
-    if j != max_width-2:
-        if vis[i][j+2] == 0:
-            possible_dir.append(1)   
-            vis[i][j+2] = 1 
+    # """East"""
+    # if j != max_width-2:
+    #     if vis[i][j+2] == 0:
+    #         possible_dir.append(1)   
+    #         vis[i][j+2] = 1 
 
     direction = np.random.choice(possible_dir, 1)
     if direction == 0:
@@ -58,7 +58,7 @@ def dfs(grid, vis, i, j, max_height, max_width):
         return dfs(grid, vis, i, j+2, max_height, max_width)
     if direction == 2:
         grid[i+1][j] = no_barrier
-        return dfs(grid, vis, i+2, j, max_height, max_width)
+        creturn dfs(grid, vis, i+2, j, max_height, max_width)
     if direction == 3:
         grid[i][j-1] = no_barrier
         return dfs(grid, vis, i, j-2, max_height, max_width)
@@ -67,7 +67,7 @@ while True:
     try: 
         grid = np.zeros([7, 19], dtype=np.int8)
         vis = np.zeros([7, 19])
-        final_grid, peg, barrier, no_barrier = dfs(grid, vis, 1, 1, 7, 19)
+          final_grid, peg, barrier, no_barrier = dfs(grid, vis, 1, 1, 7, 19)
         final_grid[0][1] = no_barrier
         final_grid[6][17] = no_barrier
         break
